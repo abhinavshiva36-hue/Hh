@@ -53,8 +53,8 @@ Follow The Steps Below!
 
 ```bash
 > termux-setup-storage
-(after that tap on permission)
-> apt install git -y
+# (after that tap on permission)
+> apt install git nodejs -y ## install node too
 > git clone https://github.com/NazwaS/termux-whatsapp-bot
 > cd termux-whatsapp-bot
 > bash install.sh
